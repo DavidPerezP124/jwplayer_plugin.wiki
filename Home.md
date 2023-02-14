@@ -6,4 +6,3 @@ To familiarize yourself with the native SDKs please check the
 
 JWPlayer docs https://docs.jwplayer.com/players/docs
 
-Contributions will be blocked until this Wiki is finished.
